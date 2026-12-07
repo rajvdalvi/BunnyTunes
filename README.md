@@ -24,55 +24,13 @@ A clean, ad-free Android music streaming client designed around a monochrome **L
 
 <table>
   <tr>
-    <td align="center" valign="top">
-      <img src="assets/screenshots/01_home.png" width="210" alt="01. Home &amp; Top Picks" />
-      <br />
-      <b>01. Home &amp; Top Picks</b>
-      <br />
-      <sub>Replay card, Recents &amp; liquid dock</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="assets/screenshots/02_liquid_dock.png" width="210" alt="02. Liquid Glass Lens" />
-      <br />
-      <b>02. Liquid Glass Lens</b>
-      <br />
-      <sub>Refracting dock lens transition</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="assets/screenshots/03_radio_flow.png" width="210" alt="03. BunnyTunes Radio" />
-      <br />
-      <b>03. BunnyTunes Radio</b>
-      <br />
-      <sub>Flow glass station &amp; moods</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="assets/screenshots/04_library.png" width="210" alt="04. Library &amp; Stats" />
-      <br />
-      <b>04. Library &amp; Stats</b>
-      <br />
-      <sub>Minutes listened &amp; playlists</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="assets/screenshots/05_settings.png" width="210" alt="05. Settings &amp; Pass" />
-      <br />
-      <b>05. Settings &amp; Pass</b>
-      <br />
-      <sub>BunnyTunes Pass &amp; catalogue</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="assets/screenshots/06_now_playing.png" width="210" alt="06. Now Playing" />
-      <br />
-      <b>06. Now Playing</b>
-      <br />
-      <sub>Edge-to-edge canvas &amp; scrubber</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="assets/screenshots/07_synced_lyrics.png" width="210" alt="07. Synced Lyrics" />
-      <br />
-      <b>07. Synced Lyrics</b>
-      <br />
-      <sub>Word-synced lyrics &amp; translate</sub>
-    </td>
+    <td><img src="assets/screenshots/01_home.png" width="200" height="433" alt="Screenshot 1" /></td>
+    <td><img src="assets/screenshots/02_liquid_dock.png" width="200" height="433" alt="Screenshot 2" /></td>
+    <td><img src="assets/screenshots/03_radio_flow.png" width="200" height="433" alt="Screenshot 3" /></td>
+    <td><img src="assets/screenshots/04_library.png" width="200" height="433" alt="Screenshot 4" /></td>
+    <td><img src="assets/screenshots/05_settings.png" width="200" height="433" alt="Screenshot 5" /></td>
+    <td><img src="assets/screenshots/06_now_playing.png" width="200" height="433" alt="Screenshot 6" /></td>
+    <td><img src="assets/screenshots/07_synced_lyrics.png" width="200" height="433" alt="Screenshot 7" /></td>
   </tr>
 </table>
 
