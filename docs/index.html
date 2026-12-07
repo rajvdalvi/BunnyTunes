@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8" />
@@ -1281,7 +1281,7 @@
 
         <!-- Category Filter Tabs -->
         <div class="flex flex-wrap items-center justify-center gap-2 mt-8" id="screenshotFilters" role="tablist">
-          <button class="sc-filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-white text-black shadow-lg shadow-white/10 transition-all" data-filter="all">All Screens (8)</button>
+          <button class="sc-filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-white text-black shadow-lg shadow-white/10 transition-all" data-filter="all">All Screens (7)</button>
           <button class="sc-filter-btn px-4 py-2 rounded-full text-xs font-semibold liquid-glass text-white/80 hover:text-white hover:bg-white/10 transition-all" data-filter="home">Home &amp; Liquid Glass</button>
           <button class="sc-filter-btn px-4 py-2 rounded-full text-xs font-semibold liquid-glass text-white/80 hover:text-white hover:bg-white/10 transition-all" data-filter="library">Radio &amp; Library</button>
           <button class="sc-filter-btn px-4 py-2 rounded-full text-xs font-semibold liquid-glass text-white/80 hover:text-white hover:bg-white/10 transition-all" data-filter="player">Player &amp; Lyrics</button>
@@ -1289,17 +1289,17 @@
         </div>
       </div>
 
-      <!-- 8 Real Screenshot Cards Grid -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7" id="screenshotGrid">
+      <!-- 7 Real Screenshot Cards Scrollable Strip -->
+      <div class="flex flex-nowrap overflow-x-auto snap-x snap-mandatory gap-6 pb-4" id="screenshotGrid">
 
         <!-- Card 1 -->
-        <div class="sc-card group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="home" data-index="0">
+        <div class="sc-card flex-none w-[240px] sm:w-[270px] snap-start group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="home" data-index="0">
           <div class="relative rounded-2xl overflow-hidden aspect-[9/19.5] bg-black border border-white/10">
             <img src="screenshots/01_home.png" alt="01 Home &amp; Top Picks" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/15 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
               <span class="px-4 py-2 rounded-full bg-white text-black text-xs font-bold shadow-2xl">Tap to Expand</span>
             </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">01 / 08</span>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">01 / 07</span>
           </div>
           <div class="pt-3.5 px-1.5">
             <h3 class="text-sm font-bold text-white group-hover:text-rose-300 transition-colors">01 • Home &amp; Top Picks</h3>
@@ -1308,13 +1308,13 @@
         </div>
 
         <!-- Card 2 -->
-        <div class="sc-card group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="home" data-index="1">
+        <div class="sc-card flex-none w-[240px] sm:w-[270px] snap-start group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="home" data-index="1">
           <div class="relative rounded-2xl overflow-hidden aspect-[9/19.5] bg-black border border-white/10">
             <img src="screenshots/02_liquid_dock.png" alt="02 Liquid Glass Navigation Lens" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/15 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
               <span class="px-4 py-2 rounded-full bg-white text-black text-xs font-bold shadow-2xl">Tap to Expand</span>
             </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">02 / 08</span>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">02 / 07</span>
           </div>
           <div class="pt-3.5 px-1.5">
             <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors">02 • Liquid Glass Lens</h3>
@@ -1323,13 +1323,13 @@
         </div>
 
         <!-- Card 3 -->
-        <div class="sc-card group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="library" data-index="2">
+        <div class="sc-card flex-none w-[240px] sm:w-[270px] snap-start group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="library" data-index="2">
           <div class="relative rounded-2xl overflow-hidden aspect-[9/19.5] bg-black border border-white/10">
             <img src="screenshots/03_radio_flow.png" alt="03 BunnyTunes Radio &amp; Flow" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/15 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
               <span class="px-4 py-2 rounded-full bg-white text-black text-xs font-bold shadow-2xl">Tap to Expand</span>
             </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">03 / 08</span>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">03 / 07</span>
           </div>
           <div class="pt-3.5 px-1.5">
             <h3 class="text-sm font-bold text-white group-hover:text-amber-300 transition-colors">03 • BunnyTunes Radio</h3>
@@ -1338,13 +1338,13 @@
         </div>
 
         <!-- Card 4 -->
-        <div class="sc-card group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="library" data-index="3">
+        <div class="sc-card flex-none w-[240px] sm:w-[270px] snap-start group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="library" data-index="3">
           <div class="relative rounded-2xl overflow-hidden aspect-[9/19.5] bg-black border border-white/10">
             <img src="screenshots/04_library.png" alt="04 Personal Library &amp; Stats" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/15 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
               <span class="px-4 py-2 rounded-full bg-white text-black text-xs font-bold shadow-2xl">Tap to Expand</span>
             </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">04 / 08</span>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">04 / 07</span>
           </div>
           <div class="pt-3.5 px-1.5">
             <h3 class="text-sm font-bold text-white group-hover:text-purple-300 transition-colors">04 • Library &amp; Telemetry</h3>
@@ -1353,13 +1353,13 @@
         </div>
 
         <!-- Card 5 -->
-        <div class="sc-card group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="settings" data-index="4">
+        <div class="sc-card flex-none w-[240px] sm:w-[270px] snap-start group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="settings" data-index="4">
           <div class="relative rounded-2xl overflow-hidden aspect-[9/19.5] bg-black border border-white/10">
             <img src="screenshots/05_settings.png" alt="05 Settings &amp; BunnyTunes Pass" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/15 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
               <span class="px-4 py-2 rounded-full bg-white text-black text-xs font-bold shadow-2xl">Tap to Expand</span>
             </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">05 / 08</span>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">05 / 07</span>
           </div>
           <div class="pt-3.5 px-1.5">
             <h3 class="text-sm font-bold text-white group-hover:text-emerald-300 transition-colors">05 • Settings &amp; Pass</h3>
@@ -1368,13 +1368,13 @@
         </div>
 
         <!-- Card 6 -->
-        <div class="sc-card group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="player" data-index="5">
+        <div class="sc-card flex-none w-[240px] sm:w-[270px] snap-start group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="player" data-index="5">
           <div class="relative rounded-2xl overflow-hidden aspect-[9/19.5] bg-black border border-white/10">
             <img src="screenshots/06_now_playing.png" alt="06 Fullscreen Now Playing" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/15 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
               <span class="px-4 py-2 rounded-full bg-white text-black text-xs font-bold shadow-2xl">Tap to Expand</span>
             </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">06 / 08</span>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">06 / 07</span>
           </div>
           <div class="pt-3.5 px-1.5">
             <h3 class="text-sm font-bold text-white group-hover:text-rose-300 transition-colors">06 • Full-Bleed Player</h3>
@@ -1383,13 +1383,13 @@
         </div>
 
         <!-- Card 7 -->
-        <div class="sc-card group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="player" data-index="6">
+        <div class="sc-card flex-none w-[240px] sm:w-[270px] snap-start group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="player" data-index="6">
           <div class="relative rounded-2xl overflow-hidden aspect-[9/19.5] bg-black border border-white/10">
             <img src="screenshots/07_synced_lyrics.png" alt="07 Synced Lyrics &amp; Translation" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/15 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
               <span class="px-4 py-2 rounded-full bg-white text-black text-xs font-bold shadow-2xl">Tap to Expand</span>
             </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">07 / 08</span>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">07 / 07</span>
           </div>
           <div class="pt-3.5 px-1.5">
             <h3 class="text-sm font-bold text-white group-hover:text-amber-300 transition-colors">07 • Synced Lyrics &amp; Sing</h3>
@@ -1397,20 +1397,7 @@
           </div>
         </div>
 
-        <!-- Card 8 -->
-        <div class="sc-card group liquid-glass rounded-[2rem] p-3.5 transition-all duration-300 hover:scale-[1.02] hover:border-white/25 cursor-pointer reveal" data-category="home" data-index="7">
-          <div class="relative rounded-2xl overflow-hidden aspect-[9/19.5] bg-black border border-white/10">
-            <img src="screenshots/08_albums_mixes.png" alt="08 Albums, Singles &amp; Song Mixes" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/15 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-              <span class="px-4 py-2 rounded-full bg-white text-black text-xs font-bold shadow-2xl">Tap to Expand</span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold text-white">08 / 08</span>
-          </div>
-          <div class="pt-3.5 px-1.5">
-            <h3 class="text-sm font-bold text-white group-hover:text-sky-300 transition-colors">08 • Albums &amp; Song Mixes</h3>
-            <p class="text-xs text-white/55 mt-1 line-clamp-2">Large-format Albums &amp; singles cards, Song mixes, Listen again, and floating mini-bar.</p>
-          </div>
-        </div>
+        <!-- Card 8 removed -->
 
       </div>
 
@@ -3233,8 +3220,7 @@
         { src: 'screenshots/04_library.png', title: '04 • Library & Telemetry', desc: 'Minutes listened card, On Device audio, Playlists, Artists, and Liked Music.' },
         { src: 'screenshots/05_settings.png', title: '05 • Settings & Pass', desc: 'Music catalogue toggle (Spotify / YouTube Music), BunnyTunes Pass, and Audio quality.' },
         { src: 'screenshots/06_now_playing.png', title: '06 • Full-Bleed Player', desc: 'Edge-to-edge album artwork canvas, inline lyric preview line, and tactile scrubber.' },
-        { src: 'screenshots/07_synced_lyrics.png', title: '07 • Synced Lyrics & Sing', desc: 'Word-by-word synced Devanagari lyrics with Vocal Reduction and live Translation controls.' },
-        { src: 'screenshots/08_albums_mixes.png', title: '08 • Albums & Song Mixes', desc: 'Large-format Albums & singles cards, Song mixes, Listen again, and floating mini-bar.' }
+        { src: 'screenshots/07_synced_lyrics.png', title: '07 • Synced Lyrics & Sing', desc: 'Word-by-word synced Devanagari lyrics with Vocal Reduction and live Translation controls.' }
       ];
       let currentScIndex = 0;
       function openScreenshotModal(index) {

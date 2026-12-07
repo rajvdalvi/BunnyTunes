@@ -22,77 +22,59 @@ A clean, ad-free Android music streaming client designed around a monochrome **L
 
 ## 📱 Screenshots
 
-<div align="center">
-
-### 1. Home, Liquid Glass Dock, Radio & Library
 <table>
   <tr>
-    <td align="center" width="25%">
-      <img src="assets/screenshots/01_home.png" width="100%" alt="01. Home & Top Picks" />
+    <td align="center" valign="top">
+      <img src="assets/screenshots/01_home.png" width="210" alt="01. Home &amp; Top Picks" />
       <br />
       <b>01. Home &amp; Top Picks</b>
       <br />
       <sub>Replay card, Recents &amp; liquid dock</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="assets/screenshots/02_liquid_dock.png" width="100%" alt="02. Liquid Glass Lens" />
+    <td align="center" valign="top">
+      <img src="assets/screenshots/02_liquid_dock.png" width="210" alt="02. Liquid Glass Lens" />
       <br />
       <b>02. Liquid Glass Lens</b>
       <br />
       <sub>Refracting dock lens transition</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="assets/screenshots/03_radio_flow.png" width="100%" alt="03. BunnyTunes Radio" />
+    <td align="center" valign="top">
+      <img src="assets/screenshots/03_radio_flow.png" width="210" alt="03. BunnyTunes Radio" />
       <br />
       <b>03. BunnyTunes Radio</b>
       <br />
       <sub>Flow glass station &amp; moods</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="assets/screenshots/04_library.png" width="100%" alt="04. Library & Telemetry" />
+    <td align="center" valign="top">
+      <img src="assets/screenshots/04_library.png" width="210" alt="04. Library &amp; Stats" />
       <br />
       <b>04. Library &amp; Stats</b>
       <br />
       <sub>Minutes listened &amp; playlists</sub>
     </td>
-  </tr>
-</table>
-
-### 2. Settings, Full-Bleed Player, Synced Lyrics & Albums
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="assets/screenshots/05_settings.png" width="100%" alt="05. Settings & BunnyTunes Pass" />
+    <td align="center" valign="top">
+      <img src="assets/screenshots/05_settings.png" width="210" alt="05. Settings &amp; Pass" />
       <br />
       <b>05. Settings &amp; Pass</b>
       <br />
       <sub>BunnyTunes Pass &amp; catalogue</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="assets/screenshots/06_now_playing.png" width="100%" alt="06. Full-Bleed Player" />
+    <td align="center" valign="top">
+      <img src="assets/screenshots/06_now_playing.png" width="210" alt="06. Now Playing" />
       <br />
       <b>06. Now Playing</b>
       <br />
       <sub>Edge-to-edge canvas &amp; scrubber</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="assets/screenshots/07_synced_lyrics.png" width="100%" alt="07. Synced Lyrics & Translation" />
+    <td align="center" valign="top">
+      <img src="assets/screenshots/07_synced_lyrics.png" width="210" alt="07. Synced Lyrics" />
       <br />
       <b>07. Synced Lyrics</b>
       <br />
-      <sub>Word-synced Devanagari &amp; translate</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/screenshots/08_albums_mixes.png" width="100%" alt="08. Albums & Song Mixes" />
-      <br />
-      <b>08. Albums &amp; Mixes</b>
-      <br />
-      <sub>Large cards, mixes &amp; Replay</sub>
+      <sub>Word-synced lyrics &amp; translate</sub>
     </td>
   </tr>
 </table>
-
-</div>
 
 ---
 
