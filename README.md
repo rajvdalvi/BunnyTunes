@@ -2,7 +2,7 @@
 
 <img src="docs/logo.png" alt="BunnyTunes Logo" width="112" height="112" />
 
-# BunnyTunes V2
+# BunnyTunes 
 ### Minimal Monochrome Liquid Glass Music Client for Android
 
 [![Website](https://img.shields.io/badge/Website-Live%20Showcase-white?style=flat-square&logo=safari&logoColor=black)](https://rajvdalvi.github.io/BunnyTunes/)
