@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="docs/logo.png" alt="BunnyTunes Logo" width="112" height="112" />
 
@@ -22,17 +22,15 @@ A clean, ad-free Android music streaming client designed around a monochrome **L
 
 ## 📱 Screenshots
 
-<table>
-  <tr>
-    <td><img src="assets/screenshots/01_home.png" width="200" height="433" alt="Screenshot 1" /></td>
-    <td><img src="assets/screenshots/02_liquid_dock.png" width="200" height="433" alt="Screenshot 2" /></td>
-    <td><img src="assets/screenshots/03_radio_flow.png" width="200" height="433" alt="Screenshot 3" /></td>
-    <td><img src="assets/screenshots/04_library.png" width="200" height="433" alt="Screenshot 4" /></td>
-    <td><img src="assets/screenshots/05_settings.png" width="200" height="433" alt="Screenshot 5" /></td>
-    <td><img src="assets/screenshots/06_now_playing.png" width="200" height="433" alt="Screenshot 6" /></td>
-    <td><img src="assets/screenshots/07_synced_lyrics.png" width="200" height="433" alt="Screenshot 7" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/screenshots/01_home.png" width="255" alt="Screenshot 1" />&nbsp;&nbsp;
+  <img src="assets/screenshots/02_liquid_dock.png" width="255" alt="Screenshot 2" />&nbsp;&nbsp;
+  <img src="assets/screenshots/03_radio_flow.png" width="255" alt="Screenshot 3" />&nbsp;&nbsp;
+  <img src="assets/screenshots/04_library.png" width="255" alt="Screenshot 4" />&nbsp;&nbsp;
+  <img src="assets/screenshots/05_settings.png" width="255" alt="Screenshot 5" />&nbsp;&nbsp;
+  <img src="assets/screenshots/06_now_playing.png" width="255" alt="Screenshot 6" />&nbsp;&nbsp;
+  <img src="assets/screenshots/07_synced_lyrics.png" width="255" alt="Screenshot 7" />
+</p>
 
 ---
 
