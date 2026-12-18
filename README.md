@@ -46,7 +46,7 @@ A clean, ad-free Android music streaming client designed around a monochrome **L
 ## 📥 Installation & Downloads
 
 ### 🤖 Android (Direct APK)
-1. Download **`BunnyTunes.apk`** (`82.37 MB`) from [GitHub Releases](https://github.com/rajvdalvi/BunnyTunes/releases/latest/download/BunnyTunes.apk).
+1. Download **`BunnyTunes.apk`** (`83.60 MB`) from [GitHub Releases](https://github.com/rajvdalvi/BunnyTunes/releases/latest/download/BunnyTunes.apk).
 2. Open the `.apk` on your Android device and tap **Install**.
 3. *Alternative (ADB):*
    ```bash
@@ -55,7 +55,7 @@ A clean, ad-free Android music streaming client designed around a monochrome **L
 
 | Asset | Platform | Type | Size | SHA-256 Checksum |
 |:---|:---:|:---:|:---:|:---|
-| **BunnyTunes.apk** | Android 8.0+ | Signed APK | 82.37 MB | `c53dde183098eda687182b55e3ab21b0a60048741a73cbfcf252497bbf88d751` |
+| **BunnyTunes.apk** | Android 8.0+ | Signed APK | 83.60 MB | `879e6eeb4ab1d480f8477df8f1e3b8844419ca8f2b7800b728a5de6e28304607` |
 
 ---
 
