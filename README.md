@@ -9,12 +9,12 @@
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/rajvdalvi/BunnyTunes/releases)
 [![Windows](https://img.shields.io/badge/Windows-Coming%20Soon-lightgrey?style=flat-square&logo=windows&logoColor=white)](#-installation--downloads)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=flat-square)](LICENSE)
-[![Latest Release](https://img.shields.io/badge/Release-v2.0-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/rajvdalvi/BunnyTunes/releases/tag/v2.0)
+[![Latest Release](https://img.shields.io/badge/Release-v3.0-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/rajvdalvi/BunnyTunes/releases/tag/v2.0)
 [![Developer](https://img.shields.io/badge/Developer-Raj%20Dalvi-black?style=flat-square)](https://github.com/rajvdalvi)
 
 A clean, ad-free Android music streaming client designed around a monochrome **Liquid Glass aesthetic**, fluid transitions, lossless audio streaming, live synced lyrics & translation, **BunnyTunes Pass**, and **Spotify playlist import**.
 
-[**Download Android APK**](https://github.com/rajvdalvi/BunnyTunes/releases/download/v2.0/BunnyTunes-V2.apk) • [**Live Showcase**](https://rajvdalvi.github.io/BunnyTunes/) • [**Screenshots**](#-screenshots) • [**Installation**](#-installation--downloads)
+[**Download Android APK**](https://github.com/rajvdalvi/BunnyTunes/releases/latest/download/BunnyTunes.apk) • [**Live Showcase**](https://rajvdalvi.github.io/BunnyTunes/) • [**Screenshots**](#-screenshots) • [**Installation**](#-installation--downloads)
 
 ---
 
@@ -34,7 +34,7 @@ A clean, ad-free Android music streaming client designed around a monochrome **L
 
 ---
 
-## ✨ What's New in V2 (`v2.0`)
+## ✨ What's New in Bunny Tunes (`v3.0`)
 
 - **Complete BunnyTunes Rebrand:** Installed launcher name is **`BunnyTunes`**, Settings shows **`BunnyTunes v2.0`** (`Developer: Raj Dalvi`), plus **BunnyTunes Pass** (`bunnytunes.app`), **BunnyTunes Radio**, and **BunnyTunes Replay** with zero legacy upstream branding.
 - **Redesigned Black & White Liquid Glass Logo:** Custom monochrome adaptive launcher foreground, themed monochrome icon (`#070709` obsidian glass backdrop), and crisp SVG marks.
@@ -46,16 +46,16 @@ A clean, ad-free Android music streaming client designed around a monochrome **L
 ## 📥 Installation & Downloads
 
 ### 🤖 Android (Direct APK)
-1. Download **`BunnyTunes-V2.apk`** (`83.67 MB`) from [GitHub Releases](https://github.com/rajvdalvi/BunnyTunes/releases/download/v2.0/BunnyTunes-V2.apk).
+1. Download **`BunnyTunes.apk`** (`82.37 MB`) from [GitHub Releases](https://github.com/rajvdalvi/BunnyTunes/releases/latest/download/BunnyTunes.apk).
 2. Open the `.apk` on your Android device and tap **Install**.
 3. *Alternative (ADB):*
    ```bash
-   adb install -r BunnyTunes-V2.apk
+   adb install -r BunnyTunes.apk
    ```
 
 | Asset | Platform | Type | Size | SHA-256 Checksum |
 |:---|:---:|:---:|:---:|:---|
-| **BunnyTunes-V2.apk** | Android 8.0+ | Signed APK | 83.67 MB | `42df74211c9719a44d9d62ccfbd22d6c0ffb1ff369b984e69ef173fe89179df8` |
+| **BunnyTunes.apk** | Android 8.0+ | Signed APK | 82.37 MB | `c53dde183098eda687182b55e3ab21b0a60048741a73cbfcf252497bbf88d751` |
 
 ---
 

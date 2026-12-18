@@ -1611,7 +1611,7 @@
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/15 border border-rose-400/25 text-xs font-bold text-rose-300 mb-1.5">
                   <span>Official Android Release</span>
                   <span class="text-white/35">•</span>
-                  <span class="gh-version-badge text-emerald-300">v2.0</span>
+                  <span class="gh-version-badge text-emerald-300">v3.0</span>
                 </div>
                 <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
                   Get BunnyTunes APK
@@ -1628,11 +1628,11 @@
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
               <div class="rounded-2xl bg-black/45 border border-white/10 p-3.5">
                 <div class="text-[10px] text-white/45 uppercase font-bold tracking-wider">Package</div>
-                <div class="text-sm font-extrabold text-white mt-0.5 truncate" title="BunnyTunes-V2.apk">BunnyTunes V2.0</div>
+                <div class="text-sm font-extrabold text-white mt-0.5 truncate" title="BunnyTunes.apk">Bunny Tunes</div>
               </div>
               <div class="rounded-2xl bg-black/45 border border-white/10 p-3.5">
                 <div class="text-[10px] text-white/45 uppercase font-bold tracking-wider">File Size</div>
-                <div class="text-sm font-extrabold text-emerald-300 mt-0.5">83.67 MB</div>
+                <div class="text-sm font-extrabold text-emerald-300 mt-0.5">82.37 MB</div>
               </div>
               <div class="rounded-2xl bg-black/45 border border-white/10 p-3.5">
                 <div class="text-[10px] text-white/45 uppercase font-bold tracking-wider">Min OS</div>
@@ -1646,9 +1646,9 @@
 
             <!-- Action Buttons -->
             <div class="flex flex-wrap gap-3 mb-6">
-              <a href="https://github.com/rajvdalvi/BunnyTunes/releases/download/v2.0/BunnyTunes-V2.apk" class="gh-download-link inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-white text-black font-bold text-sm sm:text-base hover:scale-[1.03] active:scale-95 transition-all shadow-[0_0_30px_rgba(255,255,255,0.22)]">
+              <a href="https://github.com/rajvdalvi/BunnyTunes/releases/latest/download/BunnyTunes.apk" class="gh-download-link inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-white text-black font-bold text-sm sm:text-base hover:scale-[1.03] active:scale-95 transition-all shadow-[0_0_30px_rgba(255,255,255,0.22)]">
                 <svg class="w-5 h-5 text-black" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"/></svg>
-                <span id="downloadBtnLabel">Download BunnyTunes-V2.apk</span>
+                <span id="downloadBtnLabel">Download BunnyTunes.apk</span>
               </a>
               <a href="https://github.com/rajvdalvi/BunnyTunes/releases" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm sm:text-base transition-all">
                 All Releases ↗
@@ -1671,7 +1671,7 @@
                 </button>
               </div>
               <div class="font-mono text-[11px] text-white/70 break-all select-all bg-black/40 p-2.5 rounded-xl border border-white/5">
-                42DF74211C9719A44D9D62CCFBD22D6C0FFB1FF369B984E69EF173FE89179DF8
+                C53DDE183098EDA687182B55E3AB21B0A60048741A73CBFCF252497BBF88D751
               </div>
             </div>
 
@@ -1685,7 +1685,7 @@
                 </button>
               </div>
               <div class="font-mono text-xs text-emerald-300 bg-black/40 p-2.5 rounded-xl border border-white/5">
-                adb install -r BunnyTunes-V2.apk
+                adb install -r BunnyTunes.apk
               </div>
             </div>
           </div>
@@ -1702,7 +1702,7 @@
                 <div class="text-[10px] font-bold uppercase tracking-wider text-rose-400 mb-1">Instant Mobile Scan</div>
                 <div class="font-extrabold text-white text-base">Direct APK Download</div>
                 <p class="text-xs text-white/60 mt-1 leading-relaxed">
-                  Scan this QR code with your phone camera to download <span class="text-white font-medium">BunnyTunes-V2.apk</span> directly.
+                  Scan this QR code with your phone camera to download <span class="text-white font-medium">BunnyTunes.apk</span> directly.
                 </p>
               </div>
             </div>
@@ -3153,7 +3153,7 @@
 
       // Clipboard Helpers with Toast feedback
       window.copyChecksum = function () {
-        const hash = '42DF74211C9719A44D9D62CCFBD22D6C0FFB1FF369B984E69EF173FE89179DF8';
+        const hash = 'C53DDE183098EDA687182B55E3AB21B0A60048741A73CBFCF252497BBF88D751';
         if (navigator.clipboard) {
           navigator.clipboard.writeText(hash).then(() => {
             showToast('SHA-256 hash copied to clipboard');
@@ -3168,7 +3168,7 @@
       };
 
       window.copyAdbCommand = function () {
-        const cmd = 'adb install -r BunnyTunes-V2.apk';
+        const cmd = 'adb install -r BunnyTunes.apk';
         if (navigator.clipboard) {
           navigator.clipboard.writeText(cmd).then(() => {
             showToast('ADB command copied to clipboard');

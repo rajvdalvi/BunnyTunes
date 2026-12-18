@@ -1,19 +1,14 @@
-## BunnyTunes V2 (`v2.0`) — Android Release
+## Bunny Tunes (`v3.0`) — Latest Android Release
 
-### Highlights
-- **100% BunnyTunes Identity:** Completely rebranded app UI, launcher name (`BunnyTunes`), **BunnyTunes Pass** (`bunnytunes.app`), **BunnyTunes Radio**, **BunnyTunes Replay**, and **BunnyTunes v2.0** (`Developer: Raj Dalvi`) with zero upstream legacy branding.
-- **Black & White Liquid Glass Logo:** Redesigned monochrome liquid glass launcher icon, adaptive/monochrome icons, and sharp app vector wordmarks.
-- **Spotify Playlist Import Fix:**
-  - Fixed 100+ track Spotify playlist pagination by adding pure-OkHttp embed session token harvesting in `SpotifyToken` (no fragile WebView `/api/token` dependency).
-  - Added fallback extraction & resolution for `spotify.link` / `spoti.fi` shortlinks, pasted share text, and bare 22-character playlist IDs in `SpotifyImporter`.
-- **Resource & Stability Fixes:** Recomputed all 4,432 Compose Multiplatform `.cvr` resource offsets with 0 errors and verified v2/v3 release signing.
+- **iOS-Inspired Apple Music UI & Liquid Glass:** Real-time backdrop-sampled Liquid Glass, Light theme & Live Blur enabled by default, plus responsive iOS spring animations across onboarding, library, and settings.
+- **New Sunset Amber / Coral Icon & Accent:** Frosted-glass bunny emblem with an Apple-inspired Sunset Amber → Coral (`#FF9500 → #FF2D55`) palette and matching **BunnyTunes Pass**.
+- **Isolated App Package (`com.bunnytunes.app`):** Completely standalone installation with dedicated update channel — never conflicts with or gets overwritten by other apps.
+- **Hi-Res Audio Engine:** Native C++ audio pipeline with JamesDSP, Automix, DSD playback, bit-perfect USB DAC output, synced lyrics, and Replay.
+- **1-Tap Autofill Sign-In:** Enabled Android Autofill & Passkey support for faster YouTube Music login.
 
-### Showcase
-- Live Website & Screenshots: https://rajvdalvi.github.io/BunnyTunes/#screenshots
-
-### APK Verification
-- **File:** `BunnyTunes-V2.apk`
-- **Size:** `83.67 MB` (`87,736,812` bytes)
-- **Package:** `com.dev.bitchord` (`versionCode 200`, `versionName 2.0`)
-- **Min / Target SDK:** `26` / `36`
-- **SHA-256:** `42df74211c9719a44d9d62ccfbd22d6c0ffb1ff369b984e69ef173fe89179df8`
+### Package Verification
+- **File:** `BunnyTunes.apk`
+- **Package:** `com.bunnytunes.app` (`versionCode 301`, `versionName 3.0.0`)
+- **Size:** `82.37 MB` (`86,369,330` bytes)
+- **Signing:** Signed with release keystore (APK Signature Scheme v2)
+- **SHA-256:** `c53dde183098eda687182b55e3ab21b0a60048741a73cbfcf252497bbf88d751`
