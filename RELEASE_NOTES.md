@@ -9,6 +9,6 @@
 ### Package Verification
 - **File:** `BunnyTunes.apk`
 - **Package:** `com.bunnytunes.app` (`versionCode 301`, `versionName 3.0.0`)
-- **Size:** `83.60 MB` (`86,369,330` bytes)
+- **Size:** `83.61 MB` (`86,369,330` bytes)
 - **Signing:** Signed with release keystore (APK Signature Scheme v2)
-- **SHA-256:** `879e6eeb4ab1d480f8477df8f1e3b8844419ca8f2b7800b728a5de6e28304607`
+- **SHA-256:** `86017d580ef8de3efe84944bc02c2fba28fb0c1a56fe3aa16970f4b3aa63c5c8`
