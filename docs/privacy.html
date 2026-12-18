@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BunnyTunes</title>
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: rgba(255, 255, 255, 0.82);
+      --border: rgba(0, 0, 0, 0.08);
+      --text: #1c1c1e;
+      --muted: #6e6e73;
+      --accent: #ff5e3a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top left, #fff1ea, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 24px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, #ff9500, #ff5e3a, #ff2d55);
+      color: #fff;
+      box-shadow: 0 12px 32px rgba(255, 94, 58, 0.22);
+      margin-bottom: 24px;
+    }
+    .hero img {
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 4px 0 0;
+      opacity: 0.92;
+      font-size: 0.92rem;
+    }
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 24px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    h2:first-child { margin-top: 0; }
+    p, li { color: #2c2c2e; font-size: 0.97rem; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <img src="./logo.png" alt="BunnyTunes Logo" />
+      <div>
+        <h1>BunnyTunes Privacy Policy</h1>
+        <p>Package: com.bunnytunes.app · Effective Date: December 18, 2026</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>1. Overview</h2>
+      <p>
+        <strong>BunnyTunes</strong> (developed by <strong>Raj Dalvi</strong>) respects your privacy.
+        This Privacy Policy explains what information is processed when you use the BunnyTunes Android application
+        (<code>com.bunnytunes.app</code>).
+      </p>
+
+      <h2>2. Account &amp; Session Data</h2>
+      <p>
+        If you sign in to third-party music or scrobbling services (such as YouTube Music, Spotify, Last.fm,
+        ListenBrainz, or Discord), your session tokens and preferences are stored locally on your device using
+        encrypted storage. BunnyTunes does not run a central user-tracking server and does not sell your personal
+        information.
+      </p>
+
+      <h2>3. Device Permissions</h2>
+      <ul>
+        <li><strong>Internet &amp; Network State:</strong> Used to stream audio, fetch artwork/lyrics, and load ads.</li>
+        <li><strong>Local Audio Access (<code>READ_MEDIA_AUDIO</code>):</strong> Used only to scan and play music files stored on your device.</li>
+        <li><strong>Bluetooth &amp; Audio Settings:</strong> Used to display connected audio output names and apply DSP/equalizer settings.</li>
+        <li><strong>Foreground Service &amp; Notifications:</strong> Used for uninterrupted background music playback and offline downloads.</li>
+      </ul>
+
+      <h2>4. Advertising (Unity Ads)</h2>
+      <p>
+        BunnyTunes uses <strong>Unity Ads</strong> (Unity Technologies) to display banner, interstitial, and optional
+        rewarded ads. Unity Ads may collect device identifiers (including the Android Advertising ID via
+        <code>AD_ID</code>), IP address, app usage, and ad interaction metrics to serve and measure ads.
+        For details on how Unity processes data, please review the
+        <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a>.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        BunnyTunes is not directed at children under 13, and we do not knowingly collect personal information from
+        children.
+      </p>
+
+      <h2>6. Contact &amp; Data Inquiries</h2>
+      <p>
+        If you have any questions about this Privacy Policy or your data, contact the developer:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Raj Dalvi (Student at Modern College of Engineering)</li>
+        <li><strong>Email:</strong> <a href="mailto:rajvdalvi12@gmail.com">rajvdalvi12@gmail.com</a></li>
+        <li><strong>Website:</strong> <a href="https://rajvdalvi.github.io/BunnyTunes">https://rajvdalvi.github.io/BunnyTunes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      © 2026 BunnyTunes · Developed by Raj Dalvi
+    </div>
+  </div>
+</body>
+</html>
